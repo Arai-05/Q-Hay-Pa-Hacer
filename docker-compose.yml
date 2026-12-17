@@ -69,10 +69,7 @@ services:
     networks:
       - quehaypahacer_net
 
-  # Clúster Kafka de 3 brokers coordinados por Zookeeper (Indicador Evaluación 5)
-  # Cada broker escucha en 2 listeners:
-  #   PLAINTEXT      → kafkaN:29092  (tráfico dentro de la red Docker: backend, kafka-ui, réplicas)
-  #   PLAINTEXT_HOST → localhost:909N (backend corriendo fuera de Docker, desde el PC)
+  # Clúster Kafka de 3 brokers coordinados por Zookeeper
   kafka1:
     image: confluentinc/cp-kafka:7.5.0
     container_name: quehaypahacer_kafka1
